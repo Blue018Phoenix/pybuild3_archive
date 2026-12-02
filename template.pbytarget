@@ -3,7 +3,7 @@
         "Module" : false,
         "Skip" : true,
 
-        "SupportedPlatforms" : ["windows","prospero"],
+        "SupportedPlatforms" : ["windows"],
         "SupportedConfigurations" : ["debug","development","release"],
 
         "Metadata" : {
@@ -36,7 +36,7 @@
         "Module" : true,
         "Skip" : true,
 
-        "SupportedPlatforms" : ["windows","prospero"],
+        "SupportedPlatforms" : ["windows"],
         "SupportedConfigurations" : ["debug","development","release"],
 
         "SourceDir" : "",
