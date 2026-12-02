@@ -1,0 +1,54 @@
+{
+    "SomeProject" : {
+        "Module" : false,
+        "Skip" : true,
+
+        "SupportedPlatforms" : ["windows","prospero"],
+        "SupportedConfigurations" : ["debug","development","release"],
+
+        "Metadata" : {
+            "Icon" : "path to small icon smaller than 64x64",
+            "BigIcon" : "path to larger icon",
+
+            "ProductName" : "Some Name",
+            "Copyright" : "(C) Some Company",
+            "Description" : "File Description",
+            "VersionBlk" : [1,0,0,0],
+	    "Developer" : "Fenyx Studios LLC",
+        },
+
+        "Type" : "Executable",
+        "SourceDir" : "",
+
+        "LinkDirs" : [],
+
+        "Links" : [],
+        "Includes" : [],
+        "Defines" : [],
+
+        "Modules" : [],
+
+        "OutDir" : "/path/to/bin/",
+        "OutName" : "smpname"
+    },
+
+    "SomeModule" : {
+        "Module" : true,
+        "Skip" : true,
+
+        "SupportedPlatforms" : ["windows","prospero"],
+        "SupportedConfigurations" : ["debug","development","release"],
+
+        "SourceDir" : "",
+
+        "LinkDirs" : [],
+
+        "Links" : [],
+        "Includes" : [],
+        "Defines" : [],
+
+        "Modules" : [],
+
+        "OutDir" : "/path/to/bin/"
+    }
+}

@@ -1,0 +1,35 @@
+{
+    "SomeProject" : {
+        "Module" : false,
+        "Skip" : false,
+
+        "SupportedPlatforms" : ["windows"],
+        "SupportedConfigurations" : ["debug","development","release"],
+
+        "Metadata" : {
+            "Icon" : "",
+            "BigIcon" : "",
+
+            "ProductName" : "Some Name",
+            "Copyright" : "(C) Some Company",
+            "Description" : "File Description",
+            "VersionBlk" : [1,0,0,0]
+        },
+
+        "Type" : "Executable",
+        "SourceDir" : "source/",
+
+        "LinkDirs" : [],
+
+        "Links" : [],
+        "Includes" : [],
+        "Defines" : [],
+
+        "Modules" : [
+            ["modules/testmodule/tmd.pbytarget","TestModule"]
+        ],
+
+        "OutDir" : "build/",
+        "OutName" : "test"
+    }
+}

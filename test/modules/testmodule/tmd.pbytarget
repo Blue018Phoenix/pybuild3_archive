@@ -1,0 +1,26 @@
+{
+    "TestModule" : {
+            "Module" : true,
+            "Skip" : false,
+
+            "CoreHeader" : "mod.h",
+
+            "SupportedPlatforms" : ["windows"],
+            "SupportedConfigurations" : ["debug","development","release"],
+
+            "SourceDir" : "source/",
+
+            "LinkDirs" : [],
+
+            "Links" : [],
+            "Includes" : [],
+            "Defines" : [],
+
+            "Modules" : [],
+
+            "IncludeMeDir" : "build/",
+
+            "OutDir" : "build/test/",
+            "OutName" : "TMD"
+        }
+}

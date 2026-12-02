@@ -1,0 +1,5 @@
+**/__pycache__/*
+test/.obj/
+test/build/
+test/modules/testmodule/.obj/
+test/modules/testmodule/build/
